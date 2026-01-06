@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>인기 인물 순위 - Netflix Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- 헤더 네비게이션 -->
+    <header class="header">
+        <div class="header-content">
+            <!-- 로고 -->
+            <h1 class="logo">MOVIERANK</h1>
+
+            <!-- 네비게이션 메뉴 -->
+            <nav class="nav-menu">
+                <a href="#" class="nav-link active">인기 순위</a>
+                <a href="#" class="nav-link">영화</a>
+                <a href="#" class="nav-link">TV 프로그램</a>
+                <a href="#" class="nav-link">내가 찜한 콘텐츠</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 메인 컨텐츠 -->
+    <main class="main-content">
+        <!-- 페이지 타이틀 -->
+        <section class="title-section">
+            <h2 class="page-title">인기 영화 TOP 20</h2>
+            <p class="page-subtitle">전 세계에서 가장 인기 있는 영화들을 만나보세요</p>
+        </section>
+
+        <!-- 로딩 스피너 -->
+        <div class="loading-spinner" id="loadingSpinner">
+            <div class="spinner"></div>
+            <p>로딩 중...</p>
+        </div>
+
+        <!-- 영화 그리드 -->
+        <section class="movie-grid" id="movieGrid">
+            <!-- JavaScript로 동적 생성됨 -->
+        </section>
+
+        <!-- 에러 메시지 -->
+        <div class="error-message" id="errorMessage" style="display: none;">
+            <p>데이터를 불러오는 중 오류가 발생했습니다.</p>
+            <button class="retry-button" onclick="loadPopularMovies()">다시 시도</button>
+        </div>
+    </main>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <p>© 2026 MOVIERANK. Powered by TMDB API</p>
+    </footer>
+
+    <!-- JavaScript 파일 연결 -->
+    <script src="script.js"></script>
+</body>
+
+</html>
